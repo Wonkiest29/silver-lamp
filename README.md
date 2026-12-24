@@ -4,11 +4,11 @@ A Spring Boot product catalog for the cross-application REST integration assignm
 
 ## Team and deployments
 
-- Student ID: **TODO: your student ID**
-- Partner student ID: **TODO: partner student ID**
-- This application: **TODO: public deployment URL**
-- Partner application: **TODO: partner public deployment URL**
-- Partner GitHub repository: **TODO: partner repository URL**
+- Student ID: **73705** (Mykhailo Liebiediev, [Wonkiest29](https://github.com/Wonkiest29))
+- Partner student ID: **71536** (Vladyslav Khoroshun, [Vladyslav-Khoroshun-71536](https://github.com/Vladyslav-Khoroshun-71536))
+- This application: **https:**
+- Partner application: **https:**
+- Partner GitHub repository: 
 
 ## Run locally
 
