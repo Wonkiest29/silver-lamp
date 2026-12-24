@@ -6,20 +6,12 @@ A Spring Boot product catalog for the cross-application REST integration assignm
 
 - Student ID: **73705** (Mykhailo Liebiediev, [Wonkiest29](https://github.com/Wonkiest29))
 - Partner student ID: **71536** (Vladyslav Khoroshun, [Vladyslav-Khoroshun-71536](https://github.com/Vladyslav-Khoroshun-71536))
-- This application: **[https:](https://silver.coffeedev.dev/)**
-- Partner application: ****
+- This application: **[https://silver.coffeedev.dev](https://silver.coffeedev.dev/)**
 - Partner GitHub repository: https://github.com/Vladyslav-Khoroshun-71536/product-exchange
 
 ## Run locally
 
 Requires JDK 17 or newer. Set `PARTNER_API_URL` to the partner application's origin (for example `https://partner.example.edu`), then run:
-
-```powershell
-$env:PARTNER_API_URL = "https://partner.example.edu"
-./gradlew bootRun
-```
-
-Open http://localhost:8080. The local database is persisted under `./data/`. The partner setting is optional; when blank or unreachable, local CRUD remains available and the page reports that external data is unavailable.
 
 ## REST API
 
