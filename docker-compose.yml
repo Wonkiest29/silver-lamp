@@ -2,8 +2,9 @@ services:
   app:
     build: .
     ports:
-      - "8080:8080"
+      - "6500:6500"
     environment:
+      PORT: 6500
       PARTNER_API_URL: ${PARTNER_API_URL:-}
     volumes:
       - ./data:/app/data
