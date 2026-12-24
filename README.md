@@ -7,8 +7,8 @@ A Spring Boot product catalog for the cross-application REST integration assignm
 - Student ID: **73705** (Mykhailo Liebiediev, [Wonkiest29](https://github.com/Wonkiest29))
 - Partner student ID: **71536** (Vladyslav Khoroshun, [Vladyslav-Khoroshun-71536](https://github.com/Vladyslav-Khoroshun-71536))
 - This application: **https:**
-- Partner application: **https:**
-- Partner GitHub repository: 
+- Partner application: ****
+- Partner GitHub repository: https://github.com/Vladyslav-Khoroshun-71536/product-exchange
 
 ## Run locally
 
