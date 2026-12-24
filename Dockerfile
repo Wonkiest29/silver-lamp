@@ -1,10 +1,10 @@
-FROM eclipse-temurin:21-jdk AS build
+FROM gradle:8.14.2-jdk17 AS build
 WORKDIR /workspace
 COPY . .
-RUN chmod +x gradlew && ./gradlew --no-daemon clean bootJar -x test
+RUN gradle --no-daemon bootJar
 
-FROM eclipse-temurin:21-jre
+FROM eclipse-temurin:17-jre
 WORKDIR /app
-COPY --from=build /workspace/build/libs/taskflow.jar /app/app.jar
+COPY --from=build /workspace/build/libs/*.jar app.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
